@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Thanksgiving" />
+  <meta name="theme-color" content="#FAF8F4" />
+  <title>Thanksgiving Prep &amp; Shopping Tracker</title>
+  <style>
+    :root {
+      --bg: #FAF8F4;
+      --surface: #FFFFFF;
+      --surface-alt: #F3EFE6;
+      --ink: #1E1C19;
+      --muted: #6B645B;
+      --border: #E2DBD0;
+      --accent: #8C3B2B;
+      --accent-soft: #F7ECE9;
+      --green: #256D47;
+      --green-soft: #E6F4EC;
+      --gold: #9A6700;
+      --gold-soft: #FEF6E4;
+      --radius: 12px;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .app-shell {
+      max-width: 760px;
+      margin: 0 auto;
+      padding-top: calc(10px + var(--safe-top));
+      padding-bottom: calc(115px + var(--safe-bottom));
+      padding-left: 14px;
+      padding-right: 14px;
+    }
+
+    /* Non-Sticky Single-Row Header */
+    .top-header {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 6px 2px 12px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 1
